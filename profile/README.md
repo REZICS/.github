@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/logo.svg" alt="REZICS" width="100" />
+  <img src="../public/logo.svg" alt="REZICS" width="100" />
 </div>
 
 # REZICS
